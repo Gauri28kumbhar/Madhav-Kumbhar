@@ -1,0 +1,15 @@
+# robots.txt
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow admin sections if any
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://madhavkumbhar.com/sitemap.xml
+
+# Crawl delay (optional - adjust as needed)
+Crawl-delay: 1
